@@ -51,3 +51,5 @@ An interactive Sales Performance Dashboard developed using Microsoft Excel 2021 
 Bhavya K V
 
 Aspiring Data Analyst | Excel | Data Visualization | Business Analytics
+## Dashboard Preview
+
