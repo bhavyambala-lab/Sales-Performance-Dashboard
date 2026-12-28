@@ -53,4 +53,4 @@ Bhavya K V
 Aspiring Data Analyst | Excel | Data Visualization | Business Analytics
 ## Dashboard Preview
 
-Screenshot 2026-12-28 105852.png
+![Sales Performance Dashboard](Screenshot%202026-12-28%20105852.png)
